@@ -15,7 +15,7 @@ GENERATION_MODEL_NAME = "google/flan-t5-base"
 
 # Groq config (used if GROQ_API_KEY is provided)
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
-GROQ_MODEL_NAME = os.getenv("GROQ_MODEL_NAME", "mixtral-8x7b-32768")
+GROQ_MODEL_NAME = os.getenv("GROQ_MODEL_NAME", "llama-3.1-70b-versatile")
 
 # Chunking
 CHUNK_SIZE = 800
